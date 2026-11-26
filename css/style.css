@@ -274,6 +274,15 @@ main {
   border-bottom-left-radius: 7.5px;
 }
 
+.fa-arrow-right {
+  color: white;
+  font-size: .6em;
+  background-color: rgb(255, 170, 77);
+  padding: .7em;
+  border-top-right-radius: 7.5px;
+  border-bottom-right-radius: 7.5px;
+}
+
 /******************************************
 /* Menu
 /*******************************************/
