@@ -155,21 +155,6 @@ header .navbar ul li i.fa-magnifying-glass {
 }
 
 /******************************************
-/* GRID
-/*******************************************/
-
-.container {
-  margin: 0 auto;
-  width: 60%;
-  text-align: center;
-}
-
-.col-1-4 {
-  float: left;
-  margin: 0 auto;
-}
-
-/******************************************
 /* MAIN
 /*******************************************/
 
@@ -278,7 +263,8 @@ main {
   color: white;
   font-size: .6em;
   background-color: rgb(255, 170, 77);
-  padding: .7em;
+  padding: 1.5em;
+  margin: 0;
   border-top-right-radius: 7.5px;
   border-bottom-right-radius: 7.5px;
 }
@@ -286,6 +272,17 @@ main {
 /******************************************
 /* Menu
 /*******************************************/
+
+/* .container {
+  margin: 0 auto;
+  width: 60%;
+  text-align: center;
+}
+
+.col-1-4 {
+  float: left;
+  margin: 0 auto;
+} */
 
 .menu {
   background-color: rgb(240, 240, 240);
