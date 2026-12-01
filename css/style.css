@@ -284,10 +284,10 @@ main {
   margin: 0 auto;
 } */
 
-.menu {
+.menu_section {
   background-color: rgb(240, 240, 240);
 }
 
-.menu-items {
-  width: 100%;
+.menu_items img {
+  width: 25%;
 }
