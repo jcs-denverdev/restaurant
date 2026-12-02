@@ -288,6 +288,20 @@ main {
   background-color: rgb(240, 240, 240);
 }
 
+.menu_header {
+  text-align: center;
+  padding: 3em;
+}
+
+.menu_nav-items .menu_nav {
+  padding: 1em;
+  background-color: bisque;
+}
+
+.menu_nav nav ul li {
+  float: left;
+}
+
 .menu_items img {
   width: 25%;
 }
