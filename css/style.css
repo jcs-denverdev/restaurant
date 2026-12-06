@@ -127,6 +127,10 @@ header {
 header div.img-container {
   float: left;
   width: 40%;
+
+  @media (max-width: 999px) {
+    width: 30%;
+  }
 }
 
 header div.img-container img {
@@ -138,14 +142,28 @@ header div.img-container img {
 
 header nav.navbar {
   float: right;
-  width: 60%;
   padding: 1em 0 0 0;
   background-color: rgba(226, 174, 96, 0.488);
+  
+  @media (max-width: 999px) {
+    width: 70%;
+  }
+  @media (min-width: 1000px) {
+    width: 60%;
+    
+  }
+
 }
 
 header .navbar ul {
   float: right;
-  margin-right: 3em;
+
+  @media (max-width: 999px) {
+    margin-right: 2em;
+  }
+  @media (min-width: 1000px) {
+    margin-right: 3em;
+  }
 }
 
 nav.navbar li {
