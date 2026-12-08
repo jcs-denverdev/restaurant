@@ -310,10 +310,14 @@ main section.welcome form i.fa-magnifying-glass {
 }
 
 .fa-arrow-right {
+  position: relative;
+  right: 1.1em;
+
   color: white;
-  font-size: .6em;
+  font-size: .7em;
+  display: inline;
   background-color: rgb(255, 170, 77);
-  padding: 1.5em;
+  padding: 1.35em 1.2em;
   margin: 0;
   border-top-right-radius: 7.5px;
   border-bottom-right-radius: 7.5px;
@@ -331,7 +335,6 @@ main section.welcome form i.fa-magnifying-glass {
 .menu_header {
   text-align: center;
   padding: 3em;
-  border: 1px solid black;
 }
 
 .menu_header h2.heading-bold-font {
