@@ -100,9 +100,16 @@ table {
 /* TYPOGRAPHY
 /*******************************************/
 
+li,
+main section.welcome span,
+section.about_text_container span,
+section.about_text_container p,
+section.menu_section .menu_header h5.orange-text {
+  font: 400 1em 'Roboto';
+}
+
 .navbar li {
   text-decoration: none;
-  font: 400 1em 'Roboto';
   color: black;
 }
 
@@ -143,7 +150,7 @@ header div.img-container img {
 header nav.navbar {
   float: right;
   padding: 1em 0 0 0;
-  background-color: rgba(226, 174, 96, 0.488);
+  /* background-color: rgba(226, 174, 96, 0.488); */
   
   @media (max-width: 999px) {
     width: 70%;
@@ -287,6 +294,10 @@ main section.welcome form i.fa-magnifying-glass {
   /* opacity: 1; */
 }
 
+.about_text_container h2.heading-bold-font {
+  margin-left: 0;
+}
+
 .about_text_container .whole_btn {
   margin-top: 2em;
   padding: 1em;
@@ -320,6 +331,11 @@ main section.welcome form i.fa-magnifying-glass {
 .menu_header {
   text-align: center;
   padding: 3em;
+  border: 1px solid black;
+}
+
+.menu_header h2.heading-bold-font {
+  padding-right: 0;
 }
 
 .menu_nav-items .menu_nav{
